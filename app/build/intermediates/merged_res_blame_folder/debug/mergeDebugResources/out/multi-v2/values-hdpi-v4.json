@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.erp.scanner.app-mergeDebugResources-55:/values-hdpi-v4/values-hdpi-v4.xml",
+            "map": [
+                {
+                    "source": "/Users/gauravvishwakarma/.gradle/caches/9.3.0/transforms/097992bcdf4a8016502a6c4bb64e874c/transformed/appcompat-1.6.1/res/values-hdpi-v4/values-hdpi-v4.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "6",
+                        "endColumns": "13",
+                        "endOffsets": "327"
+                    }
+                }
+            ]
+        }
+    ]
+}
